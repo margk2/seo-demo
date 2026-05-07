@@ -1,0 +1,71 @@
+body{
+	margin: 0px;
+}
+main{
+	margin-left: 300px;
+    margin-right: 300px; 
+    
+}
+
+
+h2{
+   text-alingn: center;   
+
+}
+.navbar ul{
+	list-style-type: none;
+	background-color: #000080;
+ 	padding:0px;
+	margin: 0px;
+    overflow: hidden;
+}
+.navbar a{
+	color: white;
+	text-decoration: none;
+	padding: 15px;
+	display: block;
+	text-align: center;
+}
+.navbar li{
+	float:left;
+}
+
+body {
+  background-color:#78D9FF;
+}
+div.card {
+  background-color: #252070;
+}
+p{
+	font-size: 17px;
+}
+
+html {
+    scroll-behavior: smooth; /* enables smooth scrolling */
+}
+
+.top-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #333;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-size: 16px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.top-btn:hover {
+    background-color: #555;
+}
+h2{
+  text-align:center;
+   font-size: 30px;
+}
+h3{
+	font-size:25px;
+}
+/*Tο CSS χρισιμοποιηθικε στο να φτιαξω το menu,αποστασης(padding,margins),text-align,background-color....
+ οποτε ολα αυτα χρισιμοποιηθικαν στο να σχεδιασοθμε την ιστοσελιδα μας */
